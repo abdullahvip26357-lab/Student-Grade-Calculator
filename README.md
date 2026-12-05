@@ -19,4 +19,4 @@ python main.py
 ```
 
 ## Author
-Abdullah Ahmed
+Abdullah Amer
